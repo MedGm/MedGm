@@ -8,8 +8,8 @@
 <p align="center"><sub><em><strong>
 Most of my work on AI relies on understanding data — closing the gap between a notebook that works once<br />
 and a model that survives real-world data. But I always find myself asking a simple question,<br />
-why "in some cases" a model behaves like a bad human and cheats its way to a good train result.<br />
-And in the end, I concluded: the human mind will always stay a wonder, no matter what AI reaches.
+Why do models always have to reason like humans? Why can't they develop their own ways of reasoning?<br />
+And perhaps, in the end, I've come to one conclusion: no matter how far AI advances, the human mind will always remain a wonder
 </em></sub></p></strong>
 
 <p align="center">
