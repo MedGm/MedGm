@@ -27,4 +27,4 @@ No matter how far AI advances, the human mind will always remain a wonder.
 - [MoroccoTone](https://github.com/MedGm/MoroccanLLM): Qwen2.5-7B fine-tuned on 55k Darija-French examples, published on Hugging Face.
 - [NEXUS](https://github.com/MedGm/NEXUS): streaming anomaly detection with drift-triggered retraining (Kafka, Airflow, MLflow).
 
-**Research:** [FSC-Net](https://arxiv.org/abs/2511.11707), single-author arXiv preprint on continual learning, and co-author of an article submitted to *Geodata and AI* (Elsevier).
+**Research:** [FSC-Net](https://arxiv.org/abs/2511.11707), single-author arXiv preprint on continual learning, and co-author of two articles submitted to *Geodata and AI* (Elsevier).
